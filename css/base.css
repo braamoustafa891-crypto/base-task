@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/*flex*/
+.d-flex{
+    display: flex;
+}
+
+.justify-content-between{
+    justify-content: space-between;
+}
+
+.justify-content{
+    justify-content: center;
+}
+.justify-content{
+    justify-self: left;
+}
+.position-relative{
+    position: relative;
+}
+
+.position-absolute{
+    position: absolute;
+}
+
+.position-fixed{
+    position: fixed;
+}
+.align-items-center{
+    align-items: center;
+}
+.text-center{
+    text-align: center;
+}
+.text-justify{
+    text-align: justify;
+}
+.text-left{
+    text-align: left;
+}
+/*buttons*/
+.btn{
+    background: orange;
+    padding: 12px 25px;
+    display: inline-block;
+    margin-top: 10px;
+    color: #fff;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+.btn:hover{
+    background: darkorange;
+}
+h1 ,h2,h3,h4,h5,h6{
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+p{
+    margin-bottom: 1rem;
+}
+
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.col{
+    flex: 1;
+}
+
+button.btn{
+    display: inline-block;
+    background-color: #07bf;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+    
+}
+
+.btn :hover{
+    background-color: #0056b3;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,textarea,select{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid#ccc;
+    font-size: 1rem;
+
+}
+
+.w-10{
+    width: 10%;
+}
+.w-100{
+    width: -100%;
+}
+
+.w-40{
+    width: 40%;
+}
+
+.h-500{
+    height: 50%;
+
+}
+
+.h-20{
+    height: 20%;
+}
+.img{
+    max-width: 100px;
+    height: auto;
+    display: block;
+}
+.pt-1{
+     padding-top: 5px;
+}
+    
+
+.pp{
+    padding-bottom: 5px;
+}
+.mt{
+    margin-top: 40px;
+
+}
+.mp{
+    margin-bottom: 100px;
+}
+
+
+.mp{
+    margin-bottom: 50;
+}
+ml{
+    margin-left: 90px;
+}
+.mr{
+    margin-right: 20px;
+}
+
+.footera{
+    color: #f39c12;
+    margin: 0 5px;
+    transition:color 0.3s;
+}
+
+.d-flex{
+    display: flex;
+}
+
+
+
