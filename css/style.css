@@ -6,7 +6,7 @@
     width: 100%;
     background: white;
     color: white;
-    padding-top: 80px;
+    padding: 30px 0;
 }
 .header a{
     color: black;
@@ -113,7 +113,7 @@
 }
 
 /* Portfolio */
-.row{
+.row-portfolio{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
@@ -153,9 +153,7 @@
     
 }
 
-.row.portfolio{
-    grid-template-columns: repeat(1,1fr);
-}
+
 
 /* Contact */
 .contact {
@@ -163,4 +161,37 @@ text-align: center;
 padding: 80px 0;
 }
   
+
+/*-----------*/
+/*responsive*/
+
+@media (max-width:992px){
+    
+}.row-portfolio{
+    grid-template-columns: repeat(3,1fr);
+}
+
+
+/*mobile*/
+@media(max-width: 768px){
+
+}
+.header.container{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav{
+   
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero1{
+    font-size: 28px;
+}
+
+.herop{
+    font-size: 16px;
+}
 
